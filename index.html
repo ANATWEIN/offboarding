@@ -122,7 +122,6 @@ canvas#confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-event
       <div class="welcome-info">
         <div class="welcome-info-row"><span class="wi-label">שם</span><span class="wi-val">מיכל לוי</span></div>
         <div class="welcome-info-row"><span class="wi-label">תפקיד</span><span class="wi-val">מנהלת תפעול</span></div>
-        <div class="welcome-info-row"><span class="wi-label">תאריך עזיבה</span><span class="wi-val">15 ביוני 2026</span></div>
         <div class="welcome-info-row"><span class="wi-label">יום אחרון</span><span class="wi-val">יום רביעי, 10 ביוני</span></div>
       </div>
       <div class="info-box" style="width:100%;text-align:right"><p>⏱ כל התהליך אורך כ-14 דקות. אפשר לעצור ולחזור בכל שלב.</p></div>
@@ -150,7 +149,7 @@ canvas#confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-event
     </div>
     <div class="steps-list">
       <div class="step-item active-step" onclick="goTo(3)" id="di1"><div class="step-icon">🗣️</div><div class="step-meta"><div class="step-name">ראיון עזיבה</div><div class="step-desc">שיתפי אותנו בחוויה שלך</div></div><div style="text-align:left"><span class="step-badge next-badge" id="db1">הבא</span><div style="font-size:11px;color:#aaa;margin-top:4px">~2 דק'</div></div></div>
-      <div class="step-item" onclick="goTo(4)" id="di2"><div class="step-icon">🧾</div><div class="step-meta"><div class="step-name">טופס 161 – גמר חשבון</div><div class="step-desc">סיכום תנאים + חתימה</div></div><div style="text-align:left"><span class="step-badge" id="db2" style="color:#aaa">~2 דק'</span></div></div>
+      <div class="step-item" onclick="goTo(4)" id="di2"><div class="step-icon">🧾</div><div class="step-meta"><div class="step-name">טופס 161 – גמר חשבון</div><div class="step-desc">סיכום תנאים + אישור</div></div><div style="text-align:left"><span class="step-badge" id="db2" style="color:#aaa">~2 דק'</span></div></div>
       <div class="step-item" onclick="goTo(5)" id="di3"><div class="step-icon">💻</div><div class="step-meta"><div class="step-name">החזרת ציוד</div><div class="step-desc">אישור החזרה לכל פריט</div></div><div style="text-align:left"><span class="step-badge" id="db3" style="color:#aaa">~2 דק'</span></div></div>
       <div class="step-item" onclick="goTo(6)" id="di4"><div class="step-icon">📅</div><div class="step-meta"><div class="step-name">לו"ז יום אחרון</div><div class="step-desc">תכנון יום העזיבה</div></div><div style="text-align:left"><span class="step-badge" id="db4" style="color:#aaa">~1 דק'</span></div></div>
       <div class="step-item" onclick="goTo(7)" id="di5"><div class="step-icon">📋</div><div class="step-meta"><div class="step-name">חפיפה למחליף/ה</div><div class="step-desc">העברת ידע מובנית</div></div><div style="text-align:left"><span class="step-badge" id="db5" style="color:#aaa">~4 דק'</span></div></div>
@@ -226,7 +225,7 @@ canvas#confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-event
   <div class="content">
     <div class="step-label">שלב 2 מתוך 6</div>
     <div class="screen-title">טופס 161 – גמר חשבון</div>
-    <div class="screen-sub">סקרי את הנתונים שנשלפו מהמערכת. לאחר חתימה, הקובץ יישלח למייל האישי שלך.</div>
+    <div class="screen-sub">סקרי את הנתונים שנשלפו מהמערכת. לאחר האישור, הקובץ יישלח למייל האישי שלך.</div>
     <div class="time-pill">⏱ זמן משוער: ~2 דק'</div>
 
     <div class="highlights">
@@ -236,10 +235,10 @@ canvas#confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-event
       <div class="hl-row"><span class="hl-key">יתרת ימי מחלה</span><span class="hl-val">4 ימים</span></div>
       <div class="hl-row"><span class="hl-key">מועד שחרור פנסיה/קופות</span><span class="hl-val">15 ביוני 2026</span></div>
     </div>
-    <div class="info-box"><p>ℹ️ הנתונים נשלפים אוטומטית מהמערכת. במידה ויש אי-התאמה, פני לחשב השכר לפני החתימה.</p></div>
+    <div class="info-box"><p>ℹ️ הנתונים נשלפים אוטומטית מהמערכת. במידה ויש אי-התאמה, פני לחשב השכר לפני האישור.</p></div>
 
     <div style="background:#fff8f0;border:1px solid #fad09a;border-radius:12px;padding:12px 16px;margin-bottom:16px;font-size:13px;color:#8a5c00" id="doc161-warning">
-      ⚠️ יש לפתוח ולגלול את המסמך המלא לפני החתימה
+      ⚠️ יש לפתוח ולגלול את המסמך המלא לפני האישור
     </div>
     <button onclick="openDoc161()" style="width:100%;background:#fff3f0;color:#E8593C;border:1.5px solid #E8593C;border-radius:14px;padding:14px;font-size:15px;font-weight:500;cursor:pointer;font-family:inherit;margin-bottom:14px">
       📄 צפייה במסמך המלא
@@ -260,24 +259,15 @@ canvas#confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-event
         הכספים יועמדו לרשות העובדת ביום 15 ביוני 2026.<br><br>
         <strong>ד. אישורים</strong><br>
         אני מאשרת כי קיבלתי את כל המגיע לי עבור תקופת עבודתי בסינאל בע"מ.<br><br>
-        <div style="border-top:0.5px solid #e0ddd8;padding-top:12px;margin-top:12px;color:#1D9E75;font-weight:500">✓ הגעת לסוף המסמך – ניתן עכשיו לחתום</div>
+        <div style="border-top:0.5px solid #e0ddd8;padding-top:12px;margin-top:12px;color:#1D9E75;font-weight:500">✓ הגעת לסוף המסמך – ניתן עכשיו לאשר</div>
       </div>
     </div>
     <div id="sign161-section" class="hidden">
-      <div class="opt sel-green" style="border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;margin-bottom:16px">
+      <div class="opt" id="ack161" onclick="toggleAck161()" style="border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;margin-bottom:12px">
         <span style="font-size:14px">קראתי והבנתי את המסמך המלא</span>
-        <div style="width:22px;height:22px;background:#1D9E75;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0"><span style="color:#fff;font-size:13px">✓</span></div>
+        <div id="ack161-check" style="width:22px;height:22px;border:1.5px solid #d0cdc8;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:#fff"><span style="color:#fff;font-size:13px">✓</span></div>
       </div>
-      <div class="card">
-        <div class="card-title" style="text-align:center">חתימה דיגיטלית</div>
-        <div style="font-size:12px;color:#aaa;text-align:center;margin-bottom:10px">לחצ/י על האזור — נפתח משטח חתימה גדול במסך מלא</div>
-        <div id="sig-preview-161" onclick="openSig161()" style="border:1.5px dashed #e0ddd8;border-radius:12px;min-height:110px;display:flex;align-items:center;justify-content:center;cursor:pointer;background:#fafaf8;color:#aaa;font-size:13px;padding:10px;text-align:center">🔍 לחצ/י כאן להגדלת המסך ולחתימה</div>
-        <div style="display:flex;gap:8px;margin-top:8px">
-          <button onclick="clearSig161()" style="flex:1;padding:8px;border:0.5px solid #e0ddd8;border-radius:8px;background:#fff;font-size:13px;cursor:pointer;font-family:inherit;color:#888">ניקוי</button>
-          <div style="flex:1;padding:8px;border-radius:8px;background:#f0faf6;font-size:13px;color:#0F6E56;text-align:center" id="sig-status-161">ממתין לחתימה...</div>
-        </div>
-        <div style="font-size:11px;color:#aaa;text-align:center;margin-top:8px">עותק חתום נשלח למייל האישי שלך</div>
-      </div>
+      <div style="font-size:11px;color:#aaa;text-align:center;margin-bottom:4px">עותק המסמך יישלח למייל האישי שלך</div>
     </div>
   </div>
   <div class="bottom-bar">
@@ -470,7 +460,7 @@ canvas#confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-event
       <div style="font-size:15px;color:#888;line-height:1.6;margin-bottom:24px;text-align:center">כל הטפסים נקלטו. נשמח לשמוע עליך בעתיד.</div>
       <div class="done-summary">
         <div style="font-size:13px;color:#aaa;text-align:center;margin-bottom:10px">מה הלאה?</div>
-        <div class="done-row"><div class="done-dot"></div><div style="font-size:14px;color:#1a1a1a">תקבלי מייל עם עותק טופס 161 החתום</div></div>
+        <div class="done-row"><div class="done-dot"></div><div style="font-size:14px;color:#1a1a1a">תקבלי מייל עם עותק טופס 161</div></div>
         <div class="done-row"><div class="done-dot"></div><div style="font-size:14px;color:#1a1a1a">הפנסיה והקופות ישוחררו ב-15 ביוני</div></div>
         <div class="done-row"><div class="done-dot"></div><div style="font-size:14px;color:#1a1a1a">מכתב ההמלצה יישלח אליך לאחר אישור המנהל</div></div>
         <div class="done-row"><div class="done-dot"></div><div style="font-size:14px;color:#1a1a1a">HR זמין לכל שאלה עד 30 יום לאחר העזיבה</div></div>
@@ -483,7 +473,7 @@ canvas#confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-event
 </div><!-- end phone -->
 
 <script>
-var done=[], doc161Read=false, sig161Drawn=false, currentScreen=1;
+var done=[], doc161Read=false, ack161Confirmed=false, currentScreen=1;
 
 function goTo(n){
   currentScreen=n;
@@ -577,32 +567,25 @@ function checkDoc161(el){
   if(el.scrollTop+el.clientHeight>=el.scrollHeight-10 && !doc161Read){
     doc161Read=true;
     document.getElementById('sign161-section').classList.remove('hidden');
-    initSig161();
     checkBtn161();
   }
 }
 function checkBtn161(){
-  if(doc161Read && sig161Drawn) document.getElementById('btn-161').disabled=false;
+  document.getElementById('btn-161').disabled = !(doc161Read && ack161Confirmed);
 }
-// חתימת טופס 161 — משטח החתימה המשותף (הגדלת מסך + חתימה מלאה), כמו בחוזה ההעסקה
-function initSig161(){ /* החתימה עוברת דרך משטח SynelSignature המשותף — אין canvas מקומי */ }
-function openSig161(){
-  if(typeof SynelSignature==='undefined'){alert('מודול החתימה לא נטען');return;}
-  SynelSignature.open({title:'חתימה על טופס 161 – גמר חשבון', signer:''}, function(result){
-    if(!result) return;
-    sig161Drawn=true;
-    var p=document.getElementById('sig-preview-161');
-    if(p){p.style.borderStyle='solid';p.style.borderColor='#1D9E75';p.style.background='#F0FDF4';p.innerHTML='<img src="'+result.image+'" alt="חתימה" style="max-height:96px;max-width:100%">';}
-    var st=document.getElementById('sig-status-161');if(st){st.textContent='✓ חתימה נקלטה';st.style.color='#0F6E56';}
-    checkBtn161();
-  });
-}
-function clearSig161(){
-  sig161Drawn=false;
-  var p=document.getElementById('sig-preview-161');
-  if(p){p.style.borderStyle='dashed';p.style.borderColor='#e0ddd8';p.style.background='#fafaf8';p.innerHTML='🔍 לחצ/י כאן להגדלת המסך ולחתימה';}
-  var st=document.getElementById('sig-status-161');if(st){st.textContent='ממתין לחתימה...';st.style.color='';}
-  document.getElementById('btn-161').disabled=true;
+// אישור קריאה של טופס 161 — מחליף את החתימה הדיגיטלית כמנגנון האישור
+function toggleAck161(){
+  ack161Confirmed = !ack161Confirmed;
+  var row=document.getElementById('ack161');
+  var chk=document.getElementById('ack161-check');
+  if(ack161Confirmed){
+    row.classList.add('sel-green');
+    chk.style.background='#1D9E75'; chk.style.borderColor='#1D9E75';
+  } else {
+    row.classList.remove('sel-green');
+    chk.style.background='#fff'; chk.style.borderColor='#d0cdc8';
+  }
+  checkBtn161();
 }
 
 function eqOk(n){
@@ -665,13 +648,13 @@ function resetDemo(){
 }
 function doReset(){
   try{sessionStorage.clear();}catch(e){}
-  done=[];doc161Read=false;sig161Drawn=false;currentScreen=1;
+  done=[];doc161Read=false;ack161Confirmed=false;currentScreen=1;
   var btn161=document.getElementById('btn-161');if(btn161) btn161.disabled=true;
   var dv=document.getElementById('doc161-viewer');if(dv) dv.classList.add('hidden');
   var ss=document.getElementById('sign161-section');if(ss) ss.classList.add('hidden');
   var dw=document.getElementById('doc161-warning');if(dw) dw.classList.remove('hidden');
-  var sp=document.getElementById('sig-preview-161');if(sp){sp.style.borderStyle='dashed';sp.style.borderColor='#e0ddd8';sp.style.background='#fafaf8';sp.innerHTML='🔍 לחצ/י כאן להגדלת המסך ולחתימה';}
-  var st=document.getElementById('sig-status-161');if(st){st.textContent='ממתין לחתימה...';st.style.color='';}
+  var ak=document.getElementById('ack161');if(ak) ak.classList.remove('sel-green');
+  var akc=document.getElementById('ack161-check');if(akc){akc.style.background='#fff';akc.style.borderColor='#d0cdc8';}
   document.querySelectorAll('#s3 .opt').forEach(function(o){o.classList.remove('sel','sel-green');});
   document.querySelectorAll('#stars .star').forEach(function(s){s.classList.remove('active');});
   [1,2,3,4].forEach(function(n){var eq=document.getElementById('eq'+n);if(eq){eq.style.background='';var btns=eq.querySelectorAll('.equip-btn');btns[0]&&btns[0].classList.remove('ok');btns[1]&&btns[1].classList.remove('bad');var f=document.getElementById('eq'+n+'-fault');if(f) f.style.display='none';}});
